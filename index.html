@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>мой мини-апп</title>
+    <!-- подключаем Telegram web app apt -->
+    <script src="https://telegm.org/js/telegram-wed-app.js"></script>
+    <style>
+        boby {font-family: sans-serif; text-align: center; padding: 20xp; }
+        button { padding: 10xp 20xp; font-size: 16px; margin-top: 20xp; cursor:pointer;}
+    </style>
+</head>
+<body>
+    <h1>привет, <spanid="user"></spanid></h1>
+    <p>это мини приложение.</p>
+    <buttononclik="closeapp()">закрыть</button>
+    <script>
+        let tg = window.telegram.webapp;
+        tg.expand(); // развернуть на весь экран
+        document.getElementById('user').innerText = tg.initDataUnsafe.user.first_name;
+    </script>
+    
+</body>
+</html>
